@@ -3,7 +3,7 @@
 **Asignatura:** Arquitectura de Computadoras · Tercer parcial  
 **Grupo:** 1  
 **Fecha de nuestras pruebas:** 13 de diciembre de 2026  
-**Video de nuestra demostración (2–3 minutos):** [Enlace pendiente]
+**Video de nuestra demostración (2–3 minutos):** [Ver nuestro video en YouTube](https://youtu.be/BuWLAVmyMOg)
 
 ## Nuestros integrantes
 
@@ -14,7 +14,7 @@
 
 ## Nuestro proyecto
 
-Desarrollamos una aplicación cliente-servidor de varias capas con Docker Compose. Utilizamos nginx como proxy y balanceador de carga, tres réplicas de Flask con Gunicorn, Redis como contador compartido, Uptime Kuma para monitorear la disponibilidad y Netshoot para comprobar el aislamiento. En nuestras pruebas verificamos los ocho resultados solicitados. La publicación del repositorio y del video todavía está pendiente.
+Desarrollamos una aplicación cliente-servidor de varias capas con Docker Compose. Utilizamos nginx como proxy y balanceador de carga, tres réplicas de Flask con Gunicorn, Redis como contador compartido, Uptime Kuma para monitorear la disponibilidad y Netshoot para comprobar el aislamiento. En nuestras pruebas verificamos los ocho resultados solicitados. Publicamos nuestro repositorio en GitHub y nuestra demostración en YouTube.
 
 ## Nuestra arquitectura
 
@@ -315,7 +315,7 @@ Cuando terminamos nuestras demostraciones, podemos ejecutar `docker compose down
 
 ## Nuestra entrega
 
-Tenemos las ocho pruebas documentadas con capturas reales. Antes de entregar, grabamos la demostración siguiendo [VIDEO.md](VIDEO.md), publicamos el repositorio público y agregamos el enlace real del video. No incluimos contraseñas ni el archivo `.env` en GitHub.
+Tenemos las ocho pruebas documentadas con capturas reales. Compartimos nuestra demostración en [YouTube](https://youtu.be/BuWLAVmyMOg) y la información de nuestro grupo en [VIDEO.md](VIDEO.md). No incluimos contraseñas ni el archivo `.env` en GitHub.
 
 ## Referencias técnicas
 
